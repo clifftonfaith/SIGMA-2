@@ -1,0 +1,7 @@
+{
+  "appId": "id.sigma.app",
+  "appName": "SIGMA",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "backgroundColor": "#FFFFFF"
+}
